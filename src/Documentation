@@ -1,0 +1,20 @@
+Documentation for Solitaire project
+Created by Kaitlyn Elliott, Keifer Kolar, Isaac Zabarsky
+
+To run the program:
+1. Make sure all 10 class files are within the source folder of an IntelliJ project
+    -These classes are (Card.java, Deck.java, Main.java, Window.java, ResetButton.java, QuitButton.java,
+    TextFields.java, CardSupply.java)
+2. Make sure all 53 playing card png images are located in the project folder, not within the source folder
+    -This includes 52 unique playing card faces plus the back of a card
+3. Run the main method within Main.java to load up the program, creating a separate window for the game to be played.
+4. Clicking on a card once will move it to another valid location, if possible
+    -The game will only let you make legal Solitaire moves
+5. Once the user has either completed the game, or given up, the program will need to be re-run to start another game.
+    -Closing the window will stop the program, or stopping the program will close the window.
+
+Our sources:
+-http://code.google.com/p/vector-playing-cards
+    These are the playing card images
+-https://docs.oracle.com/javase/8/docs/api/
+    This is where we found the documentation for many unfamiliar classes.
